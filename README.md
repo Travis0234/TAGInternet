@@ -10,8 +10,9 @@
 
 ### 📖 品牌介绍
 * **官方名称：** TAG Internet
-* **官网：** [TAG Internet](https://tagss.pro/#/auth/bWoAPVEO)
-* **我的邀请码：** [https://go.travisbreaker34.dpdns.org/tag](https://go.travisbreaker34.dpdns.org/tag)
+* **官网：** [官网](https://tagss.pro/#/auth/bWoAPVEO)
+* **邀请码：** [邀请码](https://go.travisbreaker34.dpdns.org/tag)
+* **备用链接：** [备用链接](https://tagss.pro/#/auth/bWoAPVEO)
 * **行业地位：** **顶级专线机场**，**不在网上宣传**，低调得很。拥有**全球节点**，家宽资源丰富，号称**家宽收藏者**。稳定性拉满，**稳定战神**。
 * 🎁 最新优惠码与测速见博客评测：[【顶级】TAG Internet 专线机场](https://travisblog.qzz.io/article/tag-internet-review)
 
